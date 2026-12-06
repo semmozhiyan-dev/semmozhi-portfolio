@@ -49,11 +49,11 @@ export default {
         },
       },
       boxShadow: {
-        'wine-sm': '0 2px 12px rgba(104, 58, 70, 0.28)',
-        'wine-md': '0 10px 35px rgba(104, 58, 70, 0.35)',
-        'wine-lg': '0 20px 60px rgba(197, 117, 124, 0.28)',
-        'wine-glow': '0 0 45px rgba(249, 170, 173, 0.20)',
-        'card-3d': '0 25px 60px -15px rgba(0, 0, 0, 0.75), 0 0 35px rgba(104, 58, 70, 0.20)',
+        'wine-sm': '0 2px 8px rgba(0, 0, 0, 0.18)',
+        'wine-md': '0 6px 18px rgba(0, 0, 0, 0.22)',
+        'wine-lg': '0 10px 28px rgba(0, 0, 0, 0.28)',
+        'wine-glow': '0 0 0 rgba(0, 0, 0, 0)',
+        'card-3d': '0 8px 24px rgba(0, 0, 0, 0.28)',
       }
     },
   },
