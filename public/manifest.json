@@ -4,8 +4,8 @@
   "description": "Portfolio of Semmozhiyan NS — Site Reliability Engineer and Founder & CEO of EKSISAI, based in Coimbatore, Tamil Nadu, India.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050406",
-  "theme_color": "#781223",
+  "background_color": "#140E1C",
+  "theme_color": "#683A46",
   "icons": [
     {
       "src": "/og-image.jpeg",

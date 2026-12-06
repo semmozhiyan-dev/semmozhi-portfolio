@@ -139,14 +139,14 @@ const LessonsPage = ({ onOpenResume }) => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#050406] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#140E1C] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
       <ScrollProgress />
 
       {/* Atmospheric Background Lighting */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div className="absolute -top-[15%] left-[20%] w-[50vw] h-[50vw] rounded-full bg-[#3D0A13]/25 blur-[160px]" />
-        <div className="absolute top-[40%] -right-[15%] w-[45vw] h-[45vw] rounded-full bg-[#781223]/15 blur-[170px]" />
-        <div className="absolute -bottom-[15%] left-[10%] w-[50vw] h-[50vw] rounded-full bg-[#26050C]/25 blur-[160px]" />
+        <div className="absolute -top-[15%] left-[20%] w-[50vw] h-[50vw] rounded-full bg-[#462037]/25 blur-[160px]" />
+        <div className="absolute top-[40%] -right-[15%] w-[45vw] h-[45vw] rounded-full bg-[#683A46]/15 blur-[170px]" />
+        <div className="absolute -bottom-[15%] left-[10%] w-[50vw] h-[50vw] rounded-full bg-[#2A1522]/25 blur-[160px]" />
       </div>
 
       <div className="relative z-10">
@@ -170,7 +170,7 @@ const LessonsPage = ({ onOpenResume }) => {
 
             <button
               onClick={onOpenResume}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all shadow-sm"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all shadow-sm"
             >
               <FileText size={13} className="text-[var(--accent-ruby)]" />
               <span>RESUME</span>
@@ -265,11 +265,11 @@ const LessonsPage = ({ onOpenResume }) => {
                       e.target.src = "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1200&q=80";
                     }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0E0B11] via-[#0E0B11]/50 to-transparent" />
-                  <div className="absolute inset-0 bg-[#3D0A13]/25 mix-blend-color" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1C1324] via-[#1C1324]/50 to-transparent" />
+                  <div className="absolute inset-0 bg-[#462037]/25 mix-blend-color" />
 
                   <div className="absolute bottom-6 left-6 right-6">
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#050406]/85 border border-white/10 backdrop-blur-md mb-2">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#140E1C]/85 border border-white/10 backdrop-blur-md mb-2">
                       <span className="font-mono text-xs font-bold text-[var(--accent-ruby)]">
                         LESSON {lesson.num}
                       </span>
@@ -284,7 +284,7 @@ const LessonsPage = ({ onOpenResume }) => {
                 <div className="p-8 sm:p-12 space-y-8">
                   
                   {/* Stage 1: What I Believed */}
-                  <div className="p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-2">
+                  <div className="p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-2">
                     <span className="font-mono text-[10px] font-bold text-[var(--text-muted)] uppercase tracking-widest block">
                       Stage 1 · What I Believed
                     </span>
@@ -350,8 +350,8 @@ const LessonsPage = ({ onOpenResume }) => {
                     e.target.src = "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=80";
                   }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0E0B11] via-transparent to-transparent" />
-                <div className="absolute inset-0 bg-[#3D0A13]/30 mix-blend-color" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1C1324] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-[#462037]/30 mix-blend-color" />
                 
                 <div className="absolute bottom-6 left-6 right-6">
                   <span className="font-mono text-xs font-bold text-[var(--accent-vibrant)] uppercase tracking-widest block mb-1">
@@ -410,7 +410,7 @@ const LessonsPage = ({ onOpenResume }) => {
                   value={reflectionText}
                   onChange={(e) => setReflectionText(e.target.value)}
                   placeholder="Record your personal insight or guiding principle here..."
-                  className="w-full p-4 rounded-2xl bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] text-xs text-[var(--text-primary)] font-light outline-none transition-colors resize-none placeholder-[var(--text-muted)]"
+                  className="w-full p-4 rounded-2xl bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] text-xs text-[var(--text-primary)] font-light outline-none transition-colors resize-none placeholder-[var(--text-muted)]"
                 />
               </div>
 
@@ -418,7 +418,7 @@ const LessonsPage = ({ onOpenResume }) => {
                 <button
                   onClick={handleCopy}
                   disabled={!reflectionText}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 transition-all shadow-sm"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 transition-all shadow-sm"
                 >
                   {copied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} className="text-[var(--accent-ruby)]" />}
                   <span>{copied ? 'Copied to Clipboard' : 'Copy Reflection'}</span>
@@ -437,7 +437,7 @@ const LessonsPage = ({ onOpenResume }) => {
         </section>
 
         {/* Minimal Footer */}
-        <footer className="border-t border-[var(--border-subtle)] bg-[#0A070D]/90 py-12">
+        <footer className="border-t border-[var(--border-subtle)] bg-[#160F1E]/90 py-12">
           <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-[var(--text-muted)]">
             <div>
               &copy; {new Date().getFullYear()} Semmozhiyan NS · Lessons Life Taught Me

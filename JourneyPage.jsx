@@ -233,14 +233,14 @@ const JourneyPage = ({ onOpenResume }) => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#050406] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#140E1C] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
       <ScrollProgress />
 
       {/* Atmospheric Background Glow */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div className="absolute -top-[15%] left-[20%] w-[50vw] h-[50vw] rounded-full bg-[#3D0A13]/25 blur-[160px]" />
-        <div className="absolute top-[40%] -right-[15%] w-[45vw] h-[45vw] rounded-full bg-[#781223]/15 blur-[170px]" />
-        <div className="absolute -bottom-[15%] left-[10%] w-[50vw] h-[50vw] rounded-full bg-[#26050C]/25 blur-[160px]" />
+        <div className="absolute -top-[15%] left-[20%] w-[50vw] h-[50vw] rounded-full bg-[#462037]/25 blur-[160px]" />
+        <div className="absolute top-[40%] -right-[15%] w-[45vw] h-[45vw] rounded-full bg-[#683A46]/15 blur-[170px]" />
+        <div className="absolute -bottom-[15%] left-[10%] w-[50vw] h-[50vw] rounded-full bg-[#2A1522]/25 blur-[160px]" />
       </div>
 
       <div className="relative z-10">
@@ -264,7 +264,7 @@ const JourneyPage = ({ onOpenResume }) => {
 
             <button
               onClick={onOpenResume}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all shadow-sm"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all shadow-sm"
             >
               <FileText size={13} className="text-[var(--accent-ruby)]" />
               <span>RESUME</span>
@@ -544,7 +544,7 @@ const JourneyPage = ({ onOpenResume }) => {
         </section>
 
         {/* Minimal Footer */}
-        <footer className="border-t border-[var(--border-subtle)] bg-[#0A070D]/90 py-12">
+        <footer className="border-t border-[var(--border-subtle)] bg-[#160F1E]/90 py-12">
           <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-[var(--text-muted)]">
             <div>
               &copy; {new Date().getFullYear()} Semmozhiyan · The Journey

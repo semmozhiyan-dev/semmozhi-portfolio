@@ -116,7 +116,7 @@ const TiltCard3D = ({ children, className = "", onClick, ...props }) => {
           className="absolute inset-0 pointer-events-none transition-opacity duration-500 z-10"
           style={{
             opacity: isHovered ? 0.35 : 0,
-            background: `radial-gradient(circle 340px at ${glarePos.x}% ${glarePos.y}%, rgba(222, 47, 82, 0.35), transparent 70%)`,
+            background: `radial-gradient(circle 340px at ${glarePos.x}% ${glarePos.y}%, rgba(249, 170, 173, 0.35), transparent 70%)`,
           }}
         />
 
@@ -175,17 +175,17 @@ const AtmosphericBackground = () => {
   return (
     <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
       {/* Deep Velvet Wine Core Nebula */}
-      <div className="absolute -top-[20%] left-[10%] w-[55vw] h-[55vw] rounded-full bg-[#3D0A13]/25 blur-[160px]" />
+      <div className="absolute -top-[20%] left-[10%] w-[55vw] h-[55vw] rounded-full bg-[#462037]/25 blur-[160px]" />
       
       {/* Rich Ruby Lateral Accent */}
-      <div className="absolute top-[35%] -right-[15%] w-[50vw] h-[50vw] rounded-full bg-[#781223]/20 blur-[170px]" />
+      <div className="absolute top-[35%] -right-[15%] w-[50vw] h-[50vw] rounded-full bg-[#683A46]/20 blur-[170px]" />
       
       {/* Deep Obsidian Noir Floor */}
-      <div className="absolute -bottom-[20%] left-[25%] w-[45vw] h-[45vw] rounded-full bg-[#26050C]/25 blur-[160px]" />
+      <div className="absolute -bottom-[20%] left-[25%] w-[45vw] h-[45vw] rounded-full bg-[#2A1522]/25 blur-[160px]" />
 
       {/* Cursor-Interactive Fluid Light Orb */}
       <motion.div
-        className="absolute w-[35vw] h-[35vw] rounded-full bg-[#A51D35]/12 blur-[140px] -translate-x-1/2 -translate-y-1/2"
+        className="absolute w-[35vw] h-[35vw] rounded-full bg-[#A1525F]/12 blur-[140px] -translate-x-1/2 -translate-y-1/2"
         style={{ left: springX, top: springY }}
       />
     </div>
@@ -219,7 +219,7 @@ const LuxuryButton = ({ children, href, to, onClick, icon: Icon, primary = false
       className={`relative inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl font-mono text-xs font-semibold tracking-wider transition-all duration-300 cursor-pointer ${
         primary
           ? 'bg-gradient-to-r from-[var(--accent-wine)] to-[var(--accent-ruby)] text-white shadow-wine-md hover:shadow-wine-lg border border-white/10'
-          : 'bg-[#0E0B11]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] hover:bg-[#15101A] shadow-sm'
+          : 'bg-[#1C1324]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] hover:bg-[#261A2E] shadow-sm'
       } ${className}`}
     >
       {Icon && <Icon size={14} className={primary ? "text-white" : "text-[var(--accent-ruby)]"} />}
@@ -291,7 +291,7 @@ const Navigation = ({ activeSection, onOpenResume }) => {
         </a>
 
         {/* Minimalist Nav Links */}
-        <nav className="hidden md:flex items-center gap-1 max-w-full overflow-x-auto bg-[#0E0B11]/70 px-4 py-2 rounded-full border border-[var(--border-subtle)] backdrop-blur-xl">
+        <nav className="hidden md:flex items-center gap-1 max-w-full overflow-x-auto bg-[#1C1324]/70 px-4 py-2 rounded-full border border-[var(--border-subtle)] backdrop-blur-xl">
           {navItems.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -321,7 +321,7 @@ const Navigation = ({ activeSection, onOpenResume }) => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={onOpenResume}
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all duration-300 shadow-sm"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all duration-300 shadow-sm"
           >
             <FileText size={13} className="text-[var(--accent-ruby)]" />
             <span>RESUME</span>
@@ -405,7 +405,7 @@ const Hero = ({ onOpenResume }) => {
                 {focusAreas.map((area) => (
                   <span
                     key={area}
-                    className="px-3.5 py-1.5 rounded-full bg-[#050406]/70 border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    className="px-3.5 py-1.5 rounded-full bg-[#140E1C]/70 border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
                   >
                     {area}
                   </span>
@@ -433,7 +433,7 @@ const Hero = ({ onOpenResume }) => {
                   href="https://github.com/semmozhiyan-dev"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-3.5 rounded-2xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
+                  className="p-3.5 rounded-2xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
                   title="GitHub"
                 >
                   <Github size={16} />
@@ -443,7 +443,7 @@ const Hero = ({ onOpenResume }) => {
                   href="https://www.linkedin.com/in/semmozhiyan/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-3.5 rounded-2xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
+                  className="p-3.5 rounded-2xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
                   title="LinkedIn"
                 >
                   <Linkedin size={16} />
@@ -451,7 +451,7 @@ const Hero = ({ onOpenResume }) => {
                 <motion.a
                   whileHover={{ y: -2 }}
                   href="mailto:semmozhiyan40@gmail.com"
-                  className="p-3.5 rounded-2xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
+                  className="p-3.5 rounded-2xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-secondary)] hover:text-white transition-all shadow-sm"
                   title="Email"
                 >
                   <Mail size={16} />
@@ -470,7 +470,7 @@ const Hero = ({ onOpenResume }) => {
             >
               <TiltCard3D className="shadow-card-3d">
                 {/* Image Container */}
-                <div className="relative rounded-[22px] overflow-hidden bg-[#0A070D] aspect-[3/4]">
+                <div className="relative rounded-[22px] overflow-hidden bg-[#160F1E] aspect-[3/4]">
                   <picture>
                     <source srcSet={profileWebp} type="image/webp" />
                     <img
@@ -487,16 +487,16 @@ const Hero = ({ onOpenResume }) => {
                   </picture>
                   
                   {/* Subtle Gradient Veil */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#050406] via-[#050406]/20 to-transparent opacity-85" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#140E1C] via-[#140E1C]/20 to-transparent opacity-85" />
 
                   {/* Top Location Badge */}
-                  <div className="absolute top-4 left-4 flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#050406]/85 border border-white/10 backdrop-blur-md">
+                  <div className="absolute top-4 left-4 flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#140E1C]/85 border border-white/10 backdrop-blur-md">
                     <MapPin size={11} className="text-[var(--accent-ruby)]" />
                     <span className="font-mono text-[10px] text-[var(--text-primary)]">India · IST</span>
                   </div>
 
                   {/* Bottom Operational Plaque */}
-                  <div className="absolute bottom-4 inset-x-4 p-5 rounded-2xl bg-[#0E0B11]/90 border border-[var(--border-wine)] backdrop-blur-xl shadow-lg">
+                  <div className="absolute bottom-4 inset-x-4 p-5 rounded-2xl bg-[#1C1324]/90 border border-[var(--border-wine)] backdrop-blur-xl shadow-lg">
                     <div className="flex items-center justify-between">
                       <div>
                         <span className="font-mono text-[9px] uppercase tracking-widest text-[var(--text-muted)] block">
@@ -572,7 +572,7 @@ const FounderVentures = () => (
                 href="https://eksisai.in"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#0E0B11]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
+                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#1C1324]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
               >
                 <span>Visit EKSISAI</span>
                 <ExternalLink size={14} className="text-[var(--accent-ruby)]" />
@@ -581,7 +581,7 @@ const FounderVentures = () => (
                 href="https://www.linkedin.com/company/eksisai/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#0E0B11]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
+                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#1C1324]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
               >
                 <span>Company LinkedIn</span>
                 <ExternalLink size={14} className="text-[var(--accent-ruby)]" />
@@ -590,7 +590,7 @@ const FounderVentures = () => (
                 href="https://www.linkedin.com/in/semmozhiyan/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#0E0B11]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
+                className="flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-[#1C1324]/80 border border-[var(--border-subtle)] hover:border-[var(--border-wine)] transition-all text-xs font-mono text-[var(--text-primary)]"
               >
                 <span>Semmozhiyan on LinkedIn</span>
                 <ExternalLink size={14} className="text-[var(--accent-ruby)]" />
@@ -716,7 +716,7 @@ const ProfessionalExperience = () => {
                 {tools.map((tool) => (
                   <span
                     key={tool}
-                    className="px-3 py-1 rounded-lg bg-[#050406]/80 border border-white/10 font-mono text-xs text-[var(--text-primary)]"
+                    className="px-3 py-1 rounded-lg bg-[#140E1C]/80 border border-white/10 font-mono text-xs text-[var(--text-primary)]"
                   >
                     {tool}
                   </span>
@@ -932,7 +932,7 @@ const PersonalProjects = () => {
                       {p.stack.map((tech) => (
                         <span
                           key={tech}
-                          className="px-2.5 py-1 rounded-md bg-[#050406]/70 border border-white/5 font-mono text-[10px] text-[var(--text-secondary)]"
+                          className="px-2.5 py-1 rounded-md bg-[#140E1C]/70 border border-white/5 font-mono text-[10px] text-[var(--text-secondary)]"
                         >
                           {tech}
                         </span>
@@ -1051,7 +1051,7 @@ const JourneyPreview = () => {
                 </div>
               </div>
 
-              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-4">
+              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)] font-semibold block">
                   Walkthrough Chapters
                 </span>
@@ -1215,7 +1215,7 @@ const LessonsPreview = () => {
                 </div>
               </div>
 
-              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-4">
+              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)] font-semibold block">
                   The Eight Chapters
                 </span>
@@ -1581,7 +1581,7 @@ const Testimonials = () => {
                 </p>
 
                 <div className="flex flex-wrap items-center gap-4 pt-2">
-                  <div className="flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-[#050406]/70 border border-[var(--border-subtle)]">
+                  <div className="flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-[#140E1C]/70 border border-[var(--border-subtle)]">
                     <div className="flex items-center gap-1">
                       {stars(ratedTestimonials.length ? Math.round(Number(averageRating)) : 0)}
                     </div>
@@ -1590,7 +1590,7 @@ const Testimonials = () => {
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#050406]/70 border border-[var(--border-subtle)] font-mono text-xs text-[var(--text-secondary)]">
+                  <div className="flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#140E1C]/70 border border-[var(--border-subtle)] font-mono text-xs text-[var(--text-secondary)]">
                     <BadgeCheck size={13} className="text-[var(--accent-ruby)]" />
                     <span>{ratedTestimonials.length} published testimonial{ratedTestimonials.length === 1 ? '' : 's'}</span>
                   </div>
@@ -1605,7 +1605,7 @@ const Testimonials = () => {
                 </div>
               </div>
 
-              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-4">
+              <div className="lg:col-span-4 p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)] font-semibold block">
                   What Feedback Covers
                 </span>
@@ -1684,7 +1684,7 @@ const Testimonials = () => {
               </p>
               <button
                 onClick={load}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all"
               >
                 <span>Try Again</span>
               </button>
@@ -1702,7 +1702,7 @@ const Testimonials = () => {
               </p>
               <a
                 href="#leave-feedback"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0E0B11] border border-[var(--border-wine)] text-[var(--accent-vibrant)] font-mono text-xs font-semibold transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1C1324] border border-[var(--border-wine)] text-[var(--accent-vibrant)] font-mono text-xs font-semibold transition-all"
               >
                 <span>Leave the First Testimonial</span>
                 <ArrowUpRight size={13} />
@@ -1792,7 +1792,7 @@ const Testimonials = () => {
                     </p>
                     <button
                       onClick={() => setFormState({ status: 'idle', message: '' })}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0E0B11] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1C1324] border border-[var(--border-subtle)] hover:border-[var(--border-wine)] text-[var(--text-primary)] font-mono text-xs font-semibold transition-all"
                     >
                       <span>Write Another</span>
                     </button>
@@ -1815,7 +1815,7 @@ const Testimonials = () => {
                           maxLength={80}
                           value={form.name}
                           onChange={(e) => setForm((prev) => ({ ...prev, name: e.target.value }))}
-                          className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
+                          className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
                           placeholder="First and last name"
                         />
                       </div>
@@ -1834,7 +1834,7 @@ const Testimonials = () => {
                           maxLength={80}
                           value={form.role}
                           onChange={(e) => setForm((prev) => ({ ...prev, role: e.target.value }))}
-                          className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
+                          className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
                           placeholder="e.g. Engineering Manager"
                         />
                       </div>
@@ -1855,7 +1855,7 @@ const Testimonials = () => {
                           maxLength={80}
                           value={form.company}
                           onChange={(e) => setForm((prev) => ({ ...prev, company: e.target.value }))}
-                          className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
+                          className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors placeholder-[var(--text-muted)]"
                           placeholder="e.g. NexGenAds Technologies"
                         />
                       </div>
@@ -1906,7 +1906,7 @@ const Testimonials = () => {
                         maxLength={2000}
                         value={form.feedback}
                         onChange={(e) => setForm((prev) => ({ ...prev, feedback: e.target.value }))}
-                        className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors resize-none placeholder-[var(--text-muted)]"
+                        className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors resize-none placeholder-[var(--text-muted)]"
                         placeholder="What was it like working with me? What changed because of the work?"
                       />
                     </div>
@@ -1944,7 +1944,7 @@ const Testimonials = () => {
             </div>
 
             <div className="lg:col-span-5 space-y-6">
-              <div className="p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-4">
+              <div className="p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)] font-semibold block">
                   How Publishing Works
                 </span>
@@ -1966,7 +1966,7 @@ const Testimonials = () => {
                 </ul>
               </div>
 
-              <div className="p-6 rounded-2xl bg-[#050406]/70 border border-white/5 space-y-4">
+              <div className="p-6 rounded-2xl bg-[#140E1C]/70 border border-white/5 space-y-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)] font-semibold block">
                   Prefer Email?
                 </span>
@@ -2102,7 +2102,7 @@ const Contact = () => {
                       data-webmcp-param-description="Topic or category of inquiry"
                       value={formData.subject}
                       onChange={(e) => setFormData(prev => ({ ...prev, subject: e.target.value }))}
-                      className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors"
+                      className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors"
                     >
                       <option value="SRE Collaboration">Site Reliability Engineering Collaboration</option>
                       <option value="Career Opportunity">Career Opportunity / SRE Position</option>
@@ -2128,7 +2128,7 @@ const Contact = () => {
                       required
                       value={formData.message}
                       onChange={(e) => setFormData(prev => ({ ...prev, message: e.target.value }))}
-                      className="w-full bg-[#050406] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors resize-none placeholder-[var(--text-muted)]"
+                      className="w-full bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] p-4 text-xs rounded-2xl outline-none text-[var(--text-primary)] font-mono transition-colors resize-none placeholder-[var(--text-muted)]"
                       placeholder="Please convey the context of your inquiry or system specifications..."
                     />
                   </div>
@@ -2155,7 +2155,7 @@ const Contact = () => {
 // --- Architectural Luxury Footer ---
 
 const Footer = () => (
-  <footer className="border-t border-[var(--border-subtle)] bg-[#0A070D]/90 py-16 relative">
+  <footer className="border-t border-[var(--border-subtle)] bg-[#160F1E]/90 py-16 relative">
     <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
       
       <div className="space-y-2 text-center md:text-left">
@@ -2248,9 +2248,9 @@ const CommandPalette = ({ isOpen, onClose }) => {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 15 }}
             transition={{ type: "spring", damping: 25, stiffness: 350 }}
-            className="fixed left-1/2 top-[22%] -translate-x-1/2 w-full max-w-lg bg-[#0E0B11] border border-[var(--border-wine)] shadow-2xl rounded-3xl overflow-hidden z-[80]"
+            className="fixed left-1/2 top-[22%] -translate-x-1/2 w-full max-w-lg bg-[#1C1324] border border-[var(--border-wine)] shadow-2xl rounded-3xl overflow-hidden z-[80]"
           >
-            <div className="flex items-center px-6 py-4 border-b border-[var(--border-subtle)] bg-[#050406]">
+            <div className="flex items-center px-6 py-4 border-b border-[var(--border-subtle)] bg-[#140E1C]">
               <Search size={15} className="text-[var(--accent-ruby)] mr-3 shrink-0" />
               <input
                 autoFocus
@@ -2260,7 +2260,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
                 value={query}
                 onChange={e => setQuery(e.target.value)}
               />
-              <span className="px-2 py-0.5 text-[9px] font-mono rounded border border-[var(--border-subtle)] bg-[#0E0B11] text-[var(--text-muted)]">
+              <span className="px-2 py-0.5 text-[9px] font-mono rounded border border-[var(--border-subtle)] bg-[#1C1324] text-[var(--text-muted)]">
                 ESC
               </span>
             </div>
@@ -2270,7 +2270,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
                 <button
                   key={action.id}
                   onClick={() => handleNavigate(action.href)}
-                  className="w-full flex items-center justify-between px-4 py-3 rounded-2xl hover:bg-[#050406] text-[var(--text-secondary)] hover:text-white transition-all text-left group"
+                  className="w-full flex items-center justify-between px-4 py-3 rounded-2xl hover:bg-[#140E1C] text-[var(--text-secondary)] hover:text-white transition-all text-left group"
                 >
                   <div>
                     <div className="font-serif text-sm font-bold group-hover:text-white">{action.label}</div>
@@ -2286,7 +2286,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
               )}
             </div>
 
-            <div className="px-6 py-3 bg-[#050406] border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono text-[var(--text-muted)]">
+            <div className="px-6 py-3 bg-[#140E1C] border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono text-[var(--text-muted)]">
               <span>Navigation</span>
               <span>Press ESC to dismiss</span>
             </div>
@@ -2315,9 +2315,9 @@ const ResumeModal = ({ isOpen, onClose }) => (
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.96 }}
           transition={{ type: "spring", damping: 25, stiffness: 350 }}
-          className="fixed inset-4 md:inset-10 bg-[#0E0B11] border border-[var(--border-wine)] shadow-2xl rounded-3xl overflow-hidden z-[90] flex flex-col"
+          className="fixed inset-4 md:inset-10 bg-[#1C1324] border border-[var(--border-wine)] shadow-2xl rounded-3xl overflow-hidden z-[90] flex flex-col"
         >
-          <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--border-subtle)] bg-[#050406]">
+          <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--border-subtle)] bg-[#140E1C]">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-xl bg-[var(--accent-wine)]/30 border border-[var(--border-wine)] text-[var(--accent-ruby)] flex items-center justify-center">
                 <FileText size={15} />
@@ -2349,7 +2349,7 @@ const ResumeModal = ({ isOpen, onClose }) => (
             </div>
           </div>
 
-          <div className="flex-1 bg-[#050406] relative">
+          <div className="flex-1 bg-[#140E1C] relative">
             <iframe
               src="/SEMMOZHIYAN_RESUME%20(4).pdf"
               className="w-full h-full"
@@ -2385,7 +2385,7 @@ const FloatingActions = ({ onOpenCmd, onOpenResume }) => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={onOpenResume}
-            className="flex items-center gap-2 px-5 py-3 bg-[#0E0B11]/90 backdrop-blur-xl border border-[var(--border-wine)] text-[var(--text-primary)] rounded-full shadow-wine-md hover:shadow-wine-lg transition-all font-mono text-xs font-bold"
+            className="flex items-center gap-2 px-5 py-3 bg-[#1C1324]/90 backdrop-blur-xl border border-[var(--border-wine)] text-[var(--text-primary)] rounded-full shadow-wine-md hover:shadow-wine-lg transition-all font-mono text-xs font-bold"
           >
             <Download size={14} className="text-[var(--accent-ruby)]" />
             <span>RESUME</span>
@@ -2456,7 +2456,7 @@ const App = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#050406] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#140E1C] text-[var(--text-primary)] selection:bg-[var(--accent-wine)] selection:text-white relative overflow-x-hidden">
       <AtmosphericBackground />
 
       <div className="relative z-10">

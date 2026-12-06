@@ -790,7 +790,7 @@ document.addEventListener('DOMContentLoaded', function() {
     featuredCards.forEach(card => {
         card.addEventListener('mouseenter', function() {
             // Add a subtle glow effect
-            this.style.boxShadow = '0 20px 40px rgba(74, 144, 226, 0.3)';
+            this.style.boxShadow = '0 20px 40px rgba(197, 117, 124, 0.3)';
         });
         
         card.addEventListener('mouseleave', function() {
@@ -891,7 +891,7 @@ if (!document.querySelector('[data-cursor-trail]')) {
             position: fixed;
             width: 20px;
             height: 20px;
-            background: radial-gradient(circle, rgba(74, 144, 226, 0.3), transparent);
+            background: radial-gradient(circle, rgba(197, 117, 124, 0.3), transparent);
             border-radius: 50%;
             pointer-events: none;
             z-index: 9998;
@@ -924,7 +924,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             if (scrollTop > 300) {
                 scrollToTopBtn.classList.add('visible');
-                progressRing.style.background = `conic-gradient(#4a90e2 ${scrollPercent * 3.6}deg, rgba(74, 144, 226, 0.2) 0deg)`;
+                progressRing.style.background = `conic-gradient(#C5757C ${scrollPercent * 3.6}deg, rgba(197, 117, 124, 0.2) 0deg)`;
             } else {
                 scrollToTopBtn.classList.remove('visible');
             }
@@ -944,7 +944,7 @@ if (!document.querySelector('[data-scroll-progress]')) {
             width: 56px;
             height: 56px;
             border-radius: 50%;
-            background: conic-gradient(#4a90e2 0deg, rgba(74, 144, 226, 0.2) 0deg);
+            background: conic-gradient(#C5757C 0deg, rgba(197, 117, 124, 0.2) 0deg);
             z-index: -1;
         }
         
