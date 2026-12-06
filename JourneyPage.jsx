@@ -308,7 +308,7 @@ const JourneyPage = ({ onOpenResume }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.7 }}
-                className="p-8 sm:p-12 rounded-lg glass-card-3d border border-[var(--border-wine)] space-y-6"
+                className="p-8 sm:p-12 rounded-2xl glass-card-3d border border-[var(--border-wine)] space-y-6"
               >
                 <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
                   <div className="flex items-center gap-3">
@@ -363,9 +363,9 @@ const JourneyPage = ({ onOpenResume }) => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.08, duration: 0.6 }}
-                  className="p-8 rounded-lg glass-card-3d border border-[var(--border-wine)] group space-y-4"
+                  className="p-8 rounded-2xl glass-card-3d border border-[var(--border-wine)] group space-y-4"
                 >
-                  <div className="w-10 h-10 rounded-md bg-[var(--accent-wine)]/25 border border-[var(--border-wine)] text-[var(--accent-vibrant)] flex items-center justify-center group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-xl bg-[var(--accent-wine)]/25 border border-[var(--border-wine)] text-[var(--accent-vibrant)] flex items-center justify-center group-hover:scale-105 transition-transform">
                     <p.icon size={18} />
                   </div>
                   <h3 className="font-serif text-lg font-bold text-[var(--text-primary)] group-hover:text-white transition-colors">
@@ -403,7 +403,7 @@ const JourneyPage = ({ onOpenResume }) => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1, duration: 0.6 }}
-                  className="p-8 sm:p-10 rounded-lg glass-card-3d border border-[var(--border-wine)] relative overflow-hidden flex flex-col justify-between group shadow-wine-sm"
+                  className="p-8 sm:p-10 rounded-2xl glass-card-3d border border-[var(--border-wine)] relative overflow-hidden flex flex-col justify-between group shadow-wine-sm"
                 >
                   <div className="absolute -top-3 -right-3 text-[var(--accent-wine)]/20 pointer-events-none group-hover:text-[var(--accent-ruby)]/20 transition-colors">
                     <Quote size={85} />
@@ -462,7 +462,7 @@ const JourneyPage = ({ onOpenResume }) => {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.1, duration: 0.6 }}
-                    className="p-6 rounded-lg glass-card-3d border border-[var(--border-wine)] flex flex-col justify-between group"
+                    className="p-6 rounded-2xl glass-card-3d border border-[var(--border-wine)] flex flex-col justify-between group"
                   >
                     <div>
                       <div className="flex items-center justify-between mb-4">
@@ -502,7 +502,7 @@ const JourneyPage = ({ onOpenResume }) => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="p-10 sm:p-14 rounded-lg glass-card-3d border-2 border-[var(--border-wine)] space-y-6 shadow-wine-lg"
+              className="p-10 sm:p-14 rounded-2xl glass-card-3d border-2 border-[var(--border-wine)] space-y-6 shadow-wine-lg"
             >
               <span className="px-4 py-1.5 rounded-full bg-[var(--accent-wine)]/30 border border-[var(--border-wine)] text-[var(--accent-vibrant)] font-mono text-xs font-bold tracking-widest uppercase inline-block">
                 STILL IN PROGRESS
@@ -533,7 +533,7 @@ const JourneyPage = ({ onOpenResume }) => {
               <div className="pt-6">
                 <Link
                   to="/"
-                  className="inline-flex items-center gap-2.5 px-8 py-4 rounded-md bg-gradient-to-r from-[var(--accent-wine)] to-[var(--accent-ruby)] text-white font-mono text-xs font-bold tracking-widest uppercase shadow-wine-md hover:shadow-wine-lg transition-all"
+                  className="inline-flex items-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-[var(--accent-wine)] to-[var(--accent-ruby)] text-white font-mono text-xs font-bold tracking-widest uppercase shadow-wine-md hover:shadow-wine-lg transition-all"
                 >
                   <ArrowLeft size={15} />
                   <span>Return to Portfolio</span>

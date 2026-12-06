@@ -212,7 +212,7 @@ const LessonsPage = ({ onOpenResume }) => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="p-8 sm:p-12 rounded-lg glass-card-3d border border-[var(--border-wine)] space-y-6 shadow-wine-md"
+              className="p-8 sm:p-12 rounded-2xl glass-card-3d border border-[var(--border-wine)] space-y-6 shadow-wine-md"
             >
               <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
                 <span className="font-mono text-xs font-bold text-[var(--accent-ruby)] tracking-widest uppercase">
@@ -251,7 +251,7 @@ const LessonsPage = ({ onOpenResume }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.7 }}
-                className="rounded-lg glass-card-3d border border-[var(--border-wine)] overflow-hidden shadow-wine-sm"
+                className="rounded-2xl glass-card-3d border border-[var(--border-wine)] overflow-hidden shadow-wine-sm"
               >
                 {/* Visual Header Image with Wine-Red Gradient Mask */}
                 <div className="relative h-64 sm:h-80 w-full overflow-hidden">
@@ -284,7 +284,7 @@ const LessonsPage = ({ onOpenResume }) => {
                 <div className="p-8 sm:p-12 space-y-8">
                   
                   {/* Stage 1: What I Believed */}
-                  <div className="p-6 rounded-md bg-[#140E1C]/70 border border-white/5 space-y-2">
+                  <div className="p-6 rounded-xl bg-[#140E1C]/70 border border-white/5 space-y-2">
                     <span className="font-mono text-[10px] font-bold text-[var(--text-muted)] uppercase tracking-widest block">
                       Stage 1 · What I Believed
                     </span>
@@ -294,7 +294,7 @@ const LessonsPage = ({ onOpenResume }) => {
                   </div>
 
                   {/* Stage 2: What I Learned */}
-                  <div className="p-6 rounded-md bg-[var(--accent-wine)]/15 border border-[var(--border-wine)] space-y-2">
+                  <div className="p-6 rounded-xl bg-[var(--accent-wine)]/15 border border-[var(--border-wine)] space-y-2">
                     <span className="font-mono text-[10px] font-bold text-[var(--accent-ruby)] uppercase tracking-widest block">
                       Stage 2 · What I Learned
                     </span>
@@ -304,7 +304,7 @@ const LessonsPage = ({ onOpenResume }) => {
                   </div>
 
                   {/* Stage 3: What I Believe Now */}
-                  <div className="p-6 rounded-md bg-[#140F18] border-l-4 border-l-[var(--accent-ruby)] border-y border-r border-white/5 space-y-2">
+                  <div className="p-6 rounded-xl bg-[#140F18] border-l-4 border-l-[var(--accent-ruby)] border-y border-r border-white/5 space-y-2">
                     <span className="font-mono text-[10px] font-bold text-[var(--accent-vibrant)] uppercase tracking-widest block">
                       Stage 3 · What I Believe Now
                     </span>
@@ -337,7 +337,7 @@ const LessonsPage = ({ onOpenResume }) => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="rounded-lg glass-card-3d border-2 border-[var(--border-wine)] overflow-hidden shadow-wine-lg"
+              className="rounded-2xl glass-card-3d border-2 border-[var(--border-wine)] overflow-hidden shadow-wine-lg"
             >
               {/* Closing Header Panorama */}
               <div className="relative h-64 sm:h-80 w-full overflow-hidden">
@@ -392,7 +392,7 @@ const LessonsPage = ({ onOpenResume }) => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className="p-8 sm:p-10 rounded-lg glass-card-3d border border-[var(--border-wine)] space-y-4"
+              className="p-8 sm:p-10 rounded-2xl glass-card-3d border border-[var(--border-wine)] space-y-4"
             >
               <span className="font-mono text-xs text-[var(--accent-ruby)] uppercase tracking-widest font-semibold block">
                 YOUR REFLECTION
@@ -410,7 +410,7 @@ const LessonsPage = ({ onOpenResume }) => {
                   value={reflectionText}
                   onChange={(e) => setReflectionText(e.target.value)}
                   placeholder="Record your personal insight or guiding principle here..."
-                  className="w-full p-4 rounded-md bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] text-xs text-[var(--text-primary)] font-light outline-none transition-colors resize-none placeholder-[var(--text-muted)]"
+                  className="w-full p-4 rounded-xl bg-[#140E1C] border border-[var(--border-subtle)] focus:border-[var(--accent-ruby)] text-xs text-[var(--text-primary)] font-light outline-none transition-colors resize-none placeholder-[var(--text-muted)]"
                 />
               </div>
 
